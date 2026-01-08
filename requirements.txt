@@ -1,0 +1,12 @@
+langchain
+langgraph
+llama-index
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+openai
+faiss-cpu
+python-multipart
+watchdog
